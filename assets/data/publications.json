@@ -1,5 +1,563 @@
 [
   {
+    "title": "From Medical Vision-Language Models to Clinical World Models: A Data-Centric Roadmap for Multimodal Clinical AI",
+    "date": "2027",
+    "pub": "IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACV 2027), FABRIC, pp. 1757–1766",
+    "authors": [
+      "Surendrabikram Thapa",
+      "Lakshmojee Koduru",
+      "Imran Razzak",
+      "Usman Naseem"
+    ],
+    "links": {
+      "Paper": "https://openaccess.thecvf.com/content/WACV2027W/FABRIC/html/Thapa_From_Medical_Vision-Language_Models_to_Clinical_World_Models_A_Data-Centric_WACVW_2027_paper.html",
+      "PDF": "https://openaccess.thecvf.com/content/WACV2027W/FABRIC/papers/Thapa_From_Medical_Vision-Language_Models_to_Clinical_World_Models_A_Data-Centric_WACVW_2027_paper.pdf",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:O0MA3yP7Y3UC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:O0MA3yP7Y3UC",
+    "cover": "/assets/images/publications/paper-previews-2026-12.svg#pub-0",
+    "cover_width": 760,
+    "cover_height": 895,
+    "cover_source": "https://openaccess.thecvf.com/content/WACV2027W/FABRIC/papers/Thapa_From_Medical_Vision-Language_Models_to_Clinical_World_Models_A_Data-Centric_WACVW_2027_paper.pdf#page=7",
+    "cover_figure": "Table 3",
+    "selected": false
+  },
+  {
+    "title": "When Iteration Cannot Help: Single-Pass Missing-Modality MRI Synthesis and What Actually Limits It",
+    "date": "2027",
+    "pub": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)",
+    "authors": [
+      "Atharva Atul Rege",
+      "Adinath Madhavrao Dukre",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Project": "https://genmilab.github.io/PRIMED/",
+      "Code": "https://github.com/genmilab/PRIMED",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:ef2wPL15CskC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:ef2wPL15CskC",
+    "cover": "https://genmilab.github.io/PRIMED/assets/paper/fig1.png",
+    "cover_width": 1722,
+    "cover_height": 526,
+    "cover_source": "https://genmilab.github.io/PRIMED/",
+    "cover_figure": "Figure 1",
+    "selected": false
+  },
+  {
+    "title": "ENGRAM: Associative Recall for Prolonged Test-Time Adaptation",
+    "date": "2027",
+    "pub": "International Conference on Learning Representations (ICLR 2027), accepted",
+    "authors": [
+      "Dwarikanath Mahapatra",
+      "Abhijit Das",
+      "Sudipta Roy",
+      "Zongyuan Ge",
+      "Jiancheng Yang",
+      "Xiaoxiao Li",
+      "Imran Razzak",
+      "Behzad Bozorgtabar"
+    ],
+    "links": {
+      "Paper": "https://openreview.net/forum?id=bkwlR0ND2g",
+      "arXiv": "https://arxiv.org/abs/2612.24945",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:OlbiQ0ttILcC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:OlbiQ0ttILcC",
+    "cover": "https://arxiv.org/html/2612.24945v2/figures/image_revisit.jpg",
+    "cover_width": 3168,
+    "cover_height": 1344,
+    "cover_source": "https://arxiv.org/html/2612.24945v2",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome",
+    "date": "2027",
+    "pub": "International Conference on Learning Representations (ICLR 2027), accepted",
+    "authors": [
+      "Haochen Xue",
+      "Anastasia Godneva",
+      "Yulong Li",
+      "Qi Cao",
+      "Zhaodong Wu",
+      "Kaiyu Liang",
+      "Jionglong Su",
+      "Eran Segal",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://openreview.net/forum?id=Azyz6klPCa",
+      "arXiv": "https://arxiv.org/abs/2610.39316",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:beqBT5984LEC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:beqBT5984LEC",
+    "cover": "/assets/images/publications/taxomfm-2610.39316.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://arxiv.org/html/2610.39316v2",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+    "date": "2026-12-22",
+    "pub": "arXiv preprint arXiv:2612.36561, 2026",
+    "authors": [
+      "Yifan Lu",
+      "Haolin Yang",
+      "Ziyun Zou",
+      "Adinath Madhavrao Dukre",
+      "Yulong Li",
+      "Xiwei Liu",
+      "Jianxu Chen",
+      "Abhijit Das",
+      "Youssef Mohamed",
+      "Huifa Li",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.36561",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:MSzX15-gZgkC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:MSzX15-gZgkC",
+    "cover": "https://arxiv.org/html/2612.36561v1/x1.png",
+    "cover_width": 1567,
+    "cover_height": 951,
+    "cover_source": "https://arxiv.org/html/2612.36561v1",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection",
+    "date": "2026-12-18",
+    "pub": "arXiv preprint arXiv:2612.30010, 2026",
+    "authors": [
+      "Shenyang Qian",
+      "Mitchell D. Harley",
+      "Imran Razzak",
+      "Robert Brander",
+      "Jasmin C. Lawes",
+      "Yang Song"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.30010",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:G887dSk7Sz8C"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:G887dSk7Sz8C",
+    "cover": "https://arxiv.org/html/2612.30010v1/np_framework.png",
+    "cover_width": 1790,
+    "cover_height": 534,
+    "cover_source": "https://arxiv.org/html/2612.30010v1",
+    "cover_figure": "Figure 4",
+    "selected": false
+  },
+  {
+    "title": "Learning Under Evaluator Shift in Generate-Select Pipelines: Expected-Score Supervision, Ranking, and Classification Diagnostics",
+    "date": "2026",
+    "pub": "Information Retrieval Research, 2(3), 2026",
+    "authors": [
+      "Dalia Nahhas",
+      "Xiaohao Cai",
+      "Imran Razzak",
+      "Shoaib Jameel"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.54195/irrj.27974",
+      "PDF": "https://irrj.org/article/download/27974/30120/89637",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:rp474-M6Y4oC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:rp474-M6Y4oC",
+    "cover": "/assets/images/publications/paper-previews-2026-12.svg#pub-4",
+    "cover_width": 780,
+    "cover_height": 470,
+    "cover_source": "https://irrj.org/article/download/27974/30120/89637#page=16",
+    "cover_figure": "Figure 1",
+    "selected": false
+  },
+  {
+    "title": "Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions",
+    "date": "2026-12-07",
+    "pub": "arXiv preprint arXiv:2612.11437, 2026",
+    "authors": [
+      "Youssef Mohamed",
+      "Imran Razzak",
+      "Xiuying Chen"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.11437",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:QI7uKX5mnFEC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:QI7uKX5mnFEC",
+    "cover": "https://arxiv.org/html/2612.11437v1/qualitative_examples.png",
+    "cover_width": 1200,
+    "cover_height": 675,
+    "cover_source": "https://arxiv.org/html/2612.11437v1",
+    "cover_figure": "Figure 4",
+    "selected": false
+  },
+  {
+    "title": "Clinically admissible counterfactual decoding for hallucination-robust medical vision–language models",
+    "date": "2026-12-05",
+    "pub": "Medical Image Analysis, 117, 104411, 2026",
+    "authors": [
+      "Dwarikanath Mahapatra",
+      "Abhijit Das",
+      "Sudipta Roy",
+      "Behzad Bozorgtabar",
+      "Imran Razzak",
+      "Mauricio Reyes"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.1016/j.media.2026.104411",
+      "PubMed": "https://pubmed.ncbi.nlm.nih.gov/43148345/",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:1YatL4jblGcC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:1YatL4jblGcC",
+    "selected": false
+  },
+  {
+    "title": "Ethical Risks and Lifecycle Governance of Large Language Models: A Cross-Domain Review of Responsible Deployment",
+    "date": "2026-12-03",
+    "pub": "Research Square preprint, 2026",
+    "authors": [
+      "Tariq M. Khan",
+      "Toufique Ahmed Soomro",
+      "Thantrira Porntaveetus",
+      "Hamid Alinejad-Rokny",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.21203/rs.3.rs-11114525/v1",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:S0CDQJw8Yr4C"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:S0CDQJw8Yr4C",
+    "cover": "/assets/images/publications/paper-previews-2026-12.svg#pub-8",
+    "cover_width": 1110,
+    "cover_height": 585,
+    "cover_source": "https://www.researchsquare.com/article/rs-11114525/v1.pdf#page=34",
+    "cover_figure": "Figure 9",
+    "selected": false
+  },
+  {
+    "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+    "date": "2026-12-03",
+    "pub": "arXiv preprint arXiv:2612.04833, 2026",
+    "authors": [
+      "Ziqi Wen",
+      "Ting Xu",
+      "Aidi Lin",
+      "Kai Yu",
+      "Jiawei Liang",
+      "Jiayu Feng",
+      "Yuliang Wei",
+      "Zhi Da Soh",
+      "Lianyu Wang",
+      "Xian Lin",
+      "Min Dang",
+      "Yangqin Feng",
+      "Liangli Zhen",
+      "Bo Liu",
+      "Qingsheng Peng",
+      "Xiayin Zhang",
+      "Can Can Xue",
+      "Lei Li",
+      "Hongwei Bran Li",
+      "Cheng Chen",
+      "Zhe Xu",
+      "Weide Liu",
+      "Yuqian Chen",
+      "Yan Wang",
+      "Tian Lin",
+      "Yawen Guo",
+      "Shujun Wang",
+      "Yitian Zhao",
+      "Runqiu Huang",
+      "Yang Bai",
+      "Jun Cheng",
+      "Xinjian Chen",
+      "Victor Koh",
+      "Christopher Kai Shun Leung",
+      "Hong Wu",
+      "Qiang Wei",
+      "Fei Tang",
+      "Dahai Zhao",
+      "Yanyan Chen",
+      "Imran Razzak",
+      "Juan Helen Zhou",
+      "Calvin Woon Loong Chin",
+      "Yanda Meng",
+      "Christopher Chen",
+      "Yang Wang",
+      "Roger S-Y Foo",
+      "Huazhu Fu",
+      "Haoyu Chen",
+      "Ching-Yu Cheng",
+      "Meng Wang"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.04833",
+      "Project": "https://vesalius.pai-healthcare.com/",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:zGWyAL6qfKUC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:zGWyAL6qfKUC",
+    "cover": "https://vesalius.pai-healthcare.com/plates/frontispiece/img/c_cut.webp",
+    "cover_width": 2289,
+    "cover_height": 1980,
+    "cover_source": "https://vesalius.pai-healthcare.com/",
+    "cover_figure": "Project illustration",
+    "selected": false
+  },
+  {
+    "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning",
+    "date": "2026-11-26",
+    "pub": "arXiv preprint arXiv:2611.36732, 2026",
+    "authors": [
+      "Shayan Nasiriboukani",
+      "Sara Atito",
+      "Umar Marikkar",
+      "Iqra Farooq",
+      "Jiantao Wu",
+      "Adinath Madhavrao Dukre",
+      "Imran Razzak",
+      "Muhammad Awais"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.36732",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:AkvegQHRDQ8C"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:AkvegQHRDQ8C",
+    "cover": "https://arxiv.org/html/2611.36732v1/main.png",
+    "cover_width": 1464,
+    "cover_height": 544,
+    "cover_source": "https://arxiv.org/html/2611.36732v1",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
+    "date": "2026-11",
+    "pub": "arXiv preprint arXiv:2611.25855 , 2026",
+    "authors": [
+      "Yifan Lu",
+      "Gaoyang Guo",
+      "Wen Chen",
+      "Ziyun Zou",
+      "Jian Wu",
+      "Han Zhu",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.25855",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:jPVjDSAV6m0C"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:jPVjDSAV6m0C",
+    "cover": "/assets/images/publications/habitusmem-2611.25855.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://arxiv.org/html/2611.25855v1",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "Think Before You Locate: Clinical Chain-of-Thought Supervision for Sequential Medical Image Grounding",
+    "date": "2026-11",
+    "pub": "arXiv preprint arXiv:2611.00041 , 2026",
+    "authors": [
+      "Adinath Madhavrao Dukre",
+      "Govinda Kolli",
+      "Yifan Lu",
+      "Ziyun Zou",
+      "Azmine Toushik Wasi",
+      "Sara Atito",
+      "Behzad Bozorgtabar",
+      "Dwarikanath Mahapatra",
+      "Muhammad Awais",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.00041",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:G7txJ4jiatkC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:G7txJ4jiatkC",
+    "cover": "/assets/images/publications/medchain-r1-2611.00041.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://arxiv.org/abs/2611.00041",
+    "cover_figure": "Figure 1",
+    "selected": false
+  },
+  {
+    "title": "Population-scale dietary signatures of the oral microbiome",
+    "date": "2026-10-28",
+    "pub": "bioRxiv 2026.10.28.762516 , 2026",
+    "authors": [
+      "Kaiyu Liang",
+      "Haochen Xue",
+      "Anastasia Godneva",
+      "Jionglong Su",
+      "Xiaojun Zhu",
+      "Huifa Li",
+      "Yulong Li",
+      "Sibei Chen",
+      "Yichen Li",
+      "Eran Segal",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://www.biorxiv.org/content/10.64898/2026.10.28.762516.abstract",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:RgMnzfD6kpIC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:RgMnzfD6kpIC",
+    "cover": "/assets/images/publications/oral-diet-biorxiv-2026.10.28.762516.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://www.biorxiv.org/content/10.64898/2026.10.28.762516v1.full",
+    "cover_figure": "Figure 1",
+    "selected": false
+  },
+  {
+    "title": "Building Production LLM Agents: An Evaluation-Driven Playbook",
+    "date": "2026-11-06",
+    "pub": "35th ACM International Conference on Information and Knowledge Management (CIKM) , 2026",
+    "authors": [
+      "Shao Tang",
+      "Aman Gupta",
+      "Kevin Rossell",
+      "Edesio Alcobaca",
+      "Lars Hertel",
+      "Imran Razzak",
+      "Flora D Salim",
+      "Luis Moneda",
+      "Herbert Fei",
+      "Daniel Silva",
+      "Rohan Ramanath"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.1145/3799682.3839275",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:4Wrxgq2JVp0C"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:4Wrxgq2JVp0C",
+    "cover": "/assets/images/publications/paper-previews-2026-12.svg#pub-14",
+    "cover_width": 720,
+    "cover_height": 350,
+    "cover_source": "https://dl.acm.org/doi/10.1145/3799682.3839275",
+    "cover_figure": "Title block",
+    "selected": false
+  },
+  {
+    "title": "M-to-M: A Discipline-Mismatch Theory of Multimodal Fact-Checking",
+    "date": "2026-11",
+    "pub": "35th ACM International Conference on Information and Knowledge Management (CIKM) , 2026",
+    "authors": [
+      "Abdulrahman Abdullah Alalawi",
+      "Basem Suleiman",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.1145/3799682.3841115",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:gI9wzKcniAoC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:gI9wzKcniAoC",
+    "cover": "/assets/images/publications/m-to-m-cikm2026.jpg",
+    "cover_width": 1512,
+    "cover_height": 801,
+    "cover_source": "https://doi.org/10.1145/3799682.3841115",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "PROCS: Uncertainty-aware Knowledge Graph Embeddings via Conceptual Spaces",
+    "date": "2026-11-06",
+    "pub": "35th ACM International Conference on Information and Knowledge Management (CIKM) , 2026",
+    "authors": [
+      "Ubaid Azam",
+      "Imran Razzak",
+      "Steven Schockaert",
+      "Shoaib Jameel"
+    ],
+    "links": {
+      "Paper": "https://doi.org/10.1145/3799682.3839959",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:TY5xIG7f_2sC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:TY5xIG7f_2sC",
+    "cover": "/assets/images/publications/procs-cikm2026.jpg",
+    "cover_width": 1512,
+    "cover_height": 801,
+    "cover_source": "https://ubaidazam.github.io/PICASO/",
+    "cover_figure": "Overview",
+    "selected": false
+  },
+  {
+    "title": "LENS: Exploiting the Cross-View Stability Gap for Hallucination Mitigation in Medical Vision–Language Models",
+    "date": "2026",
+    "pub": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2071-2081 , 2026",
+    "authors": [
+      "Dwarikanath Mahapatra",
+      "Abhijit Das",
+      "Sudipta Roy",
+      "Behzad Bozorgtabar",
+      "Imran Razzak"
+    ],
+    "links": {
+      "Paper": "https://aclanthology.org/2026.emnlp-main.88/",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:djft3U1LymYC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:djft3U1LymYC",
+    "cover": "/assets/images/publications/lens-emnlp2026.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://aclanthology.org/2026.emnlp-main.88/",
+    "cover_figure": "Figure 1",
+    "selected": false
+  },
+  {
+    "title": "SAMAC: Collaborating with Multi-Disciplinary Team for Adaptive Medical Decision-Making",
+    "date": "2026",
+    "pub": "Findings of the Association for Computational Linguistics: EMNLP 2026, 18474-18485 , 2026",
+    "authors": [
+      "Maosheng Li",
+      "Xiao Wu",
+      "Hu Wang",
+      "Imran Razzak",
+      "Yutong Xie"
+    ],
+    "links": {
+      "Paper": "https://aclanthology.org/2026.findings-emnlp.874/",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:mS4qin7VKjkC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:mS4qin7VKjkC",
+    "cover": "/assets/images/publications/samac-findings-emnlp2026.jpg",
+    "cover_width": 1512,
+    "cover_height": 801,
+    "cover_source": "https://aclanthology.org/2026.findings-emnlp.874/",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
+    "title": "HiCAP: Hierarchical Cultural Adaptation via Personality for Dialogue Generation",
+    "date": "2026",
+    "pub": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026, 885-899 , 2026",
+    "authors": [
+      "Lingzhi Shen",
+      "Xiaohao Cai",
+      "Yunfei Long",
+      "Imran Razzak",
+      "Shoaib Jameel"
+    ],
+    "links": {
+      "Paper": "https://aclanthology.org/2026.findings-aacl.46/",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:-w1eE4La9_EC"
+    },
+    "scholar_id": "GlXI4N8AAAAJ:-w1eE4La9_EC",
+    "cover": "/assets/images/publications/hicap-2611.13207.jpg",
+    "cover_width": 1429,
+    "cover_height": 840,
+    "cover_source": "https://arxiv.org/html/2611.13207v1",
+    "cover_figure": "Figure 2",
+    "selected": false
+  },
+  {
     "title": "Neither Over- nor Under-Constrained: Evaluating LLM Personalization under a Constraint Qualification Audit",
     "date": "2026-10-19",
     "pub": "arXiv preprint arXiv:2610.25676, 2026",
@@ -14,9 +572,10 @@
     ],
     "links": {
       "Paper": "https://arxiv.org/html/2610.25676v1",
-      "arXiv": "https://arxiv.org/abs/2610.25676v1"
+      "arXiv": "https://arxiv.org/abs/2610.25676v1",
+      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GlXI4N8AAAAJ&citation_for_view=GlXI4N8AAAAJ:V63Ir2N1OTwC"
     },
-    "scholar_id": null,
+    "scholar_id": "GlXI4N8AAAAJ:V63Ir2N1OTwC",
     "selected": false,
     "cover": "/assets/images/publications/552aa8c21b3ab5.webp",
     "cover_source": "https://arxiv.org/html/2610.25676v1",
@@ -2226,36 +2785,6 @@
     "selected": false
   },
   {
-    "title": "Rhythm of Opinion: A Hawkes-Graph Framework for Dynamic Propagation Analysis",
-    "date": "2026-01-01",
-    "pub": "The Web Conference 2026 , 2026",
-    "authors": [
-      "Yulong Li",
-      "Zhixiang Lu",
-      "Feilong Tang",
-      "Simin Lai",
-      "Ming Hu",
-      "Yuxuan Zhang",
-      "Haochen Xue",
-      "Zhaodong Wu",
-      "Imran Razzak",
-      "Qingxia Li",
-      "Jionglong Su"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=100&pagesize=100&citation_for_view=GlXI4N8AAAAJ:u_mOZUIutIEC",
-      "Paper": "https://arxiv.org/html/2504.15072v1",
-      "arXiv": "https://arxiv.org/abs/2504.15072v1"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:u_mOZUIutIEC",
-    "selected": false,
-    "cover": "/assets/images/publications/00e52606824930.webp",
-    "cover_source": "https://arxiv.org/html/2504.15072v1#S5.F3",
-    "cover_figure": "Figure 3",
-    "cover_width": 1600,
-    "cover_height": 966
-  },
-  {
     "title": "A Knowledge-driven Adaptive Collaboration of LLMs for Enhancing Medical Decision-making",
     "date": "2025-01-01",
     "pub": "EMNLP , 2025",
@@ -2954,27 +3483,6 @@
     },
     "scholar_id": "GlXI4N8AAAAJ:lPDSu1ZU3VAC",
     "selected": false
-  },
-  {
-    "title": "The Eye as a Window to Systemic Health: A Survey of Retinal Imaging from Classical Techniques to Oculomics",
-    "date": "2025-01-01",
-    "pub": "Available at SSRN , 2025",
-    "authors": [
-      "I Inam",
-      "I Razzak",
-      "S Jameel"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=200&pagesize=100&citation_for_view=GlXI4N8AAAAJ:VjBpw8Hezy4C",
-      "Paper": "https://scholar.google.com/scholar?cluster=3260483339942609952&hl=en&oi=scholarr"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:VjBpw8Hezy4C",
-    "selected": false,
-    "cover": "/assets/images/publications/a945eea4a2da7d.webp",
-    "cover_source": "https://scholar.google.com/scholar?cluster=3260483339942609952&hl=en&oi=scholarr#page=4",
-    "cover_figure": "Fig. 1",
-    "cover_width": 569,
-    "cover_height": 590
   },
   {
     "title": "Less but Better: Parameter-Efficient Fine-Tuning of Large Language Models for Personality Detection",
@@ -5074,25 +5582,6 @@
     "selected": false
   },
   {
-    "title": "XSRU-IoMT: Explainable simple recurrent units for threat detection in Internet of Medical Things networks",
-    "date": "2022-01-01",
-    "pub": "Future Generation Computer Systems 127, 181-193 , 2022",
-    "authors": [
-      "KI Ahmed",
-      "M Nour",
-      "R Imran",
-      "T Muhammad",
-      "P Dechang",
-      "P Yue",
-      "AB Sher"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:C-Rn0OCouf8C"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:C-Rn0OCouf8C",
-    "selected": false
-  },
-  {
     "title": "Saeeda Naz, Abida Ashraf, Fahmi Khalifa, Mohamed Reda Bouadjenek, and Shahid Mumtaz. Mutliresolutional ensemble partialnet for alzheimer detection using magnetic resonance …",
     "date": "2022-01-01",
     "pub": "International Journal of Intelligent Systems 37 (10), 6613-6630 , 2022",
@@ -5170,31 +5659,6 @@
     "selected": false
   },
   {
-    "title": "Long context modeling with ranked memory-augmented retrieval (2025)",
-    "date": "1900-01-01",
-    "pub": "URL https://arxiv. org/abs/2503.14800 , 0",
-    "authors": [
-      "G Alselwi",
-      "H Xue",
-      "S Jameel",
-      "B Suleiman",
-      "H Hacid",
-      "FD Salim",
-      "I Razzak"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:-LHtoeeytlUC",
-      "Paper": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:-LHtoeeytlUC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:-LHtoeeytlUC",
-    "selected": false,
-    "cover": "/assets/images/publications/e0b67cefcae736.webp",
-    "cover_source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:-LHtoeeytlUC#page=4",
-    "cover_figure": "Figure 2",
-    "cover_width": 503,
-    "cover_height": 427
-  },
-  {
     "title": "ClinCoT: Clinical-Aware Visual Chain-of-Thought for Medical Vision Language Models",
     "date": "2026-01-01",
     "pub": "MICCAI , 2026",
@@ -5269,7 +5733,10 @@
     "cover_source": "https://arxiv.org/html/2503.14800v3#S3.F2",
     "cover_figure": "Figure 2",
     "cover_width": 1515,
-    "cover_height": 1200
+    "cover_height": 1200,
+    "alternate_scholar_ids": [
+      "GlXI4N8AAAAJ:-LHtoeeytlUC"
+    ]
   },
   {
     "title": "MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs",
@@ -5948,7 +6415,37 @@
       "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:kQqwFFzsCTwC"
     },
     "scholar_id": "GlXI4N8AAAAJ:kQqwFFzsCTwC",
-    "selected": false
+    "selected": false,
+    "related_preprint": {
+      "title": "Rhythm of Opinion: A Hawkes-Graph Framework for Dynamic Propagation Analysis",
+      "date": "2026-01-01",
+      "pub": "The Web Conference 2026 , 2026",
+      "authors": [
+        "Yulong Li",
+        "Zhixiang Lu",
+        "Feilong Tang",
+        "Simin Lai",
+        "Ming Hu",
+        "Yuxuan Zhang",
+        "Haochen Xue",
+        "Zhaodong Wu",
+        "Imran Razzak",
+        "Qingxia Li",
+        "Jionglong Su"
+      ],
+      "links": {
+        "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=100&pagesize=100&citation_for_view=GlXI4N8AAAAJ:u_mOZUIutIEC",
+        "Paper": "https://arxiv.org/html/2504.15072v1",
+        "arXiv": "https://arxiv.org/abs/2504.15072v1"
+      },
+      "scholar_id": "GlXI4N8AAAAJ:u_mOZUIutIEC",
+      "selected": false,
+      "cover": "/assets/images/publications/00e52606824930.webp",
+      "cover_source": "https://arxiv.org/html/2504.15072v1#S5.F3",
+      "cover_figure": "Figure 3",
+      "cover_width": 1600,
+      "cover_height": 966
+    }
   },
   {
     "title": "Focal Modulation and Bidirectional Feature Fusion Network for Medical Image Segmentation",
@@ -6030,48 +6527,6 @@
     "cover_figure": "Figure 2",
     "cover_width": 1600,
     "cover_height": 461
-  },
-  {
-    "title": "Retinal Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health",
-    "date": "2025-01-01",
-    "pub": "arXiv preprint arXiv:2508.03538 , 2025",
-    "authors": [
-      "I Razzak",
-      "S Jameel"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:gFrPXmx1TSsC",
-      "Paper": "https://arxiv.org/pdf/2508.03538?"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:gFrPXmx1TSsC",
-    "selected": false,
-    "cover": "/assets/images/publications/906a7621c5b875.webp",
-    "cover_source": "https://arxiv.org/pdf/2508.03538?#page=2",
-    "cover_figure": "Fig. 1",
-    "cover_width": 568,
-    "cover_height": 603
-  },
-  {
-    "title": "Integrated oculomics and lipidomics reveal microvascular-metabolic signatures associated with cardiovascular health in a healthy cohort",
-    "date": "2025-01-01",
-    "pub": "arXiv , 2025",
-    "authors": [
-      "I Inamullah",
-      "EE Vidal Rosas",
-      "I Razzak",
-      "S Jameel"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=300&pagesize=100&citation_for_view=GlXI4N8AAAAJ:i8eIfGGcn98C",
-      "Paper": "https://arxiv.org/html/2507.12663v1"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:i8eIfGGcn98C",
-    "selected": false,
-    "cover": "/assets/images/publications/bfb19534ea828e.webp",
-    "cover_source": "https://arxiv.org/html/2507.12663v1#S2.F11",
-    "cover_figure": "Figure 11",
-    "cover_width": 1600,
-    "cover_height": 900
   },
   {
     "title": "scAGC: Learning Adaptive Cell Graphs with Contrastive Guidance for Single-Cell Clustering",
@@ -7544,7 +7999,7 @@
   {
     "title": "Retinal–Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health",
     "date": "2025-01-01",
-    "pub": "International Conference on Medical Imaging and Computer-Aided Diagnosis … , 2025",
+    "pub": "International Conference on Medical Imaging and Computer-Aided Diagnosis … , 2025",
     "authors": [
       "I Ullah",
       "I Razzak",
@@ -7552,7 +8007,8 @@
     ],
     "links": {
       "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:654Jc7Ppz2kC",
-      "Paper": "https://link.springer.com/chapter/10.1007/978-981-95-7425-4_50"
+      "Paper": "https://link.springer.com/chapter/10.1007/978-981-95-7425-4_50",
+      "arXiv": "https://arxiv.org/abs/2508.03538"
     },
     "scholar_id": "GlXI4N8AAAAJ:654Jc7Ppz2kC",
     "selected": false,
@@ -7839,29 +8295,6 @@
     "cover_height": 900
   },
   {
-    "title": "Rolling Ball Optimizer: Learning by ironing out loss landscape wrinkles",
-    "date": "2025-01-01",
-    "pub": "arXiv preprint arXiv:2505.19527 , 2025",
-    "authors": [
-      "MD Belgoumri",
-      "MR Bouadjenek",
-      "H Hacid",
-      "I Razzak",
-      "S Aryal"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:Lo8V22OuN40C",
-      "Paper": "https://arxiv.org/pdf/2505.19527"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:Lo8V22OuN40C",
-    "selected": false,
-    "cover": "/assets/images/publications/20f654fdf2ce3d.webp",
-    "cover_source": "https://arxiv.org/pdf/2505.19527#page=3",
-    "cover_figure": "Figure 1",
-    "cover_width": 434,
-    "cover_height": 265
-  },
-  {
     "title": "Few Labels with Active Learning: From Weak to Strong Labels for Misinformation Detection",
     "date": "2025-01-01",
     "pub": "Companion Proceedings of the ACM on Web Conference 2025, 2592-2596 , 2025",
@@ -7894,26 +8327,6 @@
       "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:j2GSQqY3pL0C"
     },
     "scholar_id": "GlXI4N8AAAAJ:j2GSQqY3pL0C",
-    "selected": false
-  },
-  {
-    "title": "Retinal Pathways to Asthma Diagnosis: AI-Driven Insight",
-    "date": "2025-01-01",
-    "pub": "The Association for Research in Vision and Ophthalmology , 2025",
-    "authors": [
-      "T Umar",
-      "Farooq",
-      "Matt",
-      "S Sonit",
-      "L Angelica",
-      "T Feilong",
-      "G Zongyuan",
-      "..."
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:rzmi0EmCOGEC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:rzmi0EmCOGEC",
     "selected": false
   },
   {
@@ -8206,29 +8619,6 @@
     "selected": false
   },
   {
-    "title": "A deep learning-based framework for automatic brain زغم یامویلگ یاهروموت یدنب tumors classification using transfer learning",
-    "date": "2020-01-01",
-    "pub": "Circuits, Syst Signal Pro 39 (2), 757-75 , 2020",
-    "authors": [
-      "A Rehman",
-      "S Naz",
-      "MI Razzak",
-      "F Akram",
-      "M Imran"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:6ZzL7HXColQC",
-      "Paper": "https://link.springer.com/article/10.1007/s00034-019-01246-3"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:6ZzL7HXColQC",
-    "selected": false,
-    "cover": "/assets/images/publications/afbaa66a7e2b47.webp",
-    "cover_source": "https://link.springer.com/article/10.1007/s00034-019-01246-3#Fig3",
-    "cover_figure": "Fig. 3",
-    "cover_width": 312,
-    "cover_height": 182
-  },
-  {
     "title": "BioALBERT: A Simple and Effective Pre-trained Language Model for Biomedical Named Entity Recognition 1",
     "date": "2020-01-01",
     "pub": "arXiv preprint arXiv:2009.09223 , 2020",
@@ -8374,29 +8764,6 @@
     "selected": false
   },
   {
-    "title": "A Deep Learning-Based Framework for Automatic Brain Tumors Classification Using Transfer Learning",
-    "date": "2019-01-01",
-    "pub": "Circuits, Systems, and Signal Processing, 1-19 , 2019",
-    "authors": [
-      "A Rahman",
-      "S Naz",
-      "MI Razzak",
-      "F Akram",
-      "M Imran"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:uDGL6kOW6j0C",
-      "Paper": "https://link.springer.com/article/10.1007/s00034-019-01246-3"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:uDGL6kOW6j0C",
-    "selected": false,
-    "cover": "/assets/images/publications/18140bc43ae143.webp",
-    "cover_source": "https://link.springer.com/article/10.1007/s00034-019-01246-3#Fig3",
-    "cover_figure": "Fig. 3",
-    "cover_width": 312,
-    "cover_height": 182
-  },
-  {
     "title": "Event Detection in Twitter Stream using Weighted Dynamic Heartbeat Graph Approach",
     "date": "2019-01-01",
     "pub": "IEEE Computational Intelligence Magazine, 1-14 , 2019",
@@ -8444,26 +8811,6 @@
     },
     "scholar_id": "GlXI4N8AAAAJ:SWgZeABleR0C",
     "selected": false
-  },
-  {
-    "title": "Writer Identification Using Machine Learning Approaches: A Comprehensive Review",
-    "date": "2018-01-01",
-    "pub": "Multimedia Tools and Applications , 2018",
-    "authors": [
-      "SN Arshia Rehman",
-      "MI Razzak"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:4MWp96NkSFoC",
-      "Paper": "https://link.springer.com/article/10.1007/s11042-018-6577-1"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:4MWp96NkSFoC",
-    "selected": false,
-    "cover": "/assets/images/publications/c6b967e30ea3f1.webp",
-    "cover_source": "https://link.springer.com/article/10.1007/s11042-018-6577-1#Fig5",
-    "cover_figure": "Fig. 5",
-    "cover_width": 685,
-    "cover_height": 302
   },
   {
     "title": "4th International Conference on Behavioral, Economic, and Socio-Cultural Computing, BESC 2017",
@@ -8644,21 +8991,6 @@
     "selected": false
   },
   {
-    "title": "Perturbation-enabled Deep Federated Learning for Preserving Internet of Things-based Social Networks",
-    "date": "1900-01-01",
-    "pub": "ACM Transactions on Multimedia Computing, Communications, and Applications , 0",
-    "authors": [
-      "B Turnbull",
-      "MI Razzak",
-      "S Salim"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:VBDT71xRUdcC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:VBDT71xRUdcC",
-    "selected": false
-  },
-  {
     "title": "A Self-Assessing Anatomical World Model for Unified Multi-Domain Ultrasound Biometry",
     "date": "1900-01-01",
     "pub": "The 1st MICCAI Workshop on Medical World Models , 0",
@@ -8703,19 +9035,6 @@
     "selected": false
   },
   {
-    "title": "Energy Efficient Distributed Face Recognition in Wireless Sensor Network",
-    "date": "1900-01-01",
-    "pub": "Wireless Personal Communications , 0",
-    "authors": [
-      "K Imran"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=400&pagesize=100&citation_for_view=GlXI4N8AAAAJ:uQVPmWFBlwUC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:uQVPmWFBlwUC",
-    "selected": false
-  },
-  {
     "title": "C -AFCL: Cross-task Calibration for Asynchronous Federated Continual Learning",
     "date": "1900-01-01",
     "pub": "",
@@ -8737,28 +9056,6 @@
     "selected": false
   },
   {
-    "title": "Retinal Lipidomics Associations as Candidate Biomarkers for Cardiovascular Health",
-    "date": "1900-01-01",
-    "pub": "",
-    "authors": [
-      " Inamullah",
-      "Imran Razzak",
-      "Shoaib Jameel"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=500&pagesize=100&citation_for_view=GlXI4N8AAAAJ:Yw6v6SrDvuUC",
-      "Paper": "https://arxiv.org/html/2508.03538v1",
-      "arXiv": "https://arxiv.org/abs/2508.03538v1"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:Yw6v6SrDvuUC",
-    "selected": false,
-    "cover": "/assets/images/publications/02b40652cf052e.webp",
-    "cover_source": "https://arxiv.org/html/2508.03538v1#S1.F1",
-    "cover_figure": "Fig. 1",
-    "cover_width": 979,
-    "cover_height": 1200
-  },
-  {
     "title": "Saeeda Naz, and Ahmad Zaib. 2017",
     "date": "1900-01-01",
     "pub": "Deep learning for medical image processing: Overview, challenges and future … , 0",
@@ -8769,20 +9066,6 @@
       "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=500&pagesize=100&citation_for_view=GlXI4N8AAAAJ:g30IDTdgJMgC"
     },
     "scholar_id": "GlXI4N8AAAAJ:g30IDTdgJMgC",
-    "selected": false
-  },
-  {
-    "title": "An Intelligent Risk Management Framework for Monitoring Vehicular Engine Health",
-    "date": "1900-01-01",
-    "pub": "",
-    "authors": [
-      "N Moustafa",
-      "I Razzak"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=500&pagesize=100&citation_for_view=GlXI4N8AAAAJ:o9ULDYDKYbIC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:o9ULDYDKYbIC",
     "selected": false
   },
   {
@@ -8800,24 +9083,6 @@
       "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=500&pagesize=100&citation_for_view=GlXI4N8AAAAJ:_9Xh93LWpsYC"
     },
     "scholar_id": "GlXI4N8AAAAJ:_9Xh93LWpsYC",
-    "selected": false
-  },
-  {
-    "title": "BEAST: Leveraging Contrastive Learning and Unsupervised Sentence Embeddings for Improved Drug Abuse Detection",
-    "date": "1900-01-01",
-    "pub": "The First International Workshop on Transformative Insights in Multifaceted … , 0",
-    "authors": [
-      "U Naseem",
-      "S Shiwakoti",
-      "SB Shah",
-      "S Thapa",
-      "W Wang",
-      "I Razzak"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&cstart=500&pagesize=100&citation_for_view=GlXI4N8AAAAJ:oynPyU19kbsC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:oynPyU19kbsC",
     "selected": false
   },
   {
@@ -9840,22 +10105,6 @@
     "cover_figure": "Figure 4",
     "cover_width": 1600,
     "cover_height": 533
-  },
-  {
-    "title": "Depressionnet: learning multi-modalities with user post summarization for depression detection on social media",
-    "date": "2021-01-01",
-    "pub": "proceedings of the 44th international ACM SIGIR conference on research and … , 2021",
-    "authors": [
-      "H Zogan",
-      "I Razzak",
-      "S Jameel",
-      "G Xu"
-    ],
-    "links": {
-      "Google Scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=GlXI4N8AAAAJ&pagesize=100&citation_for_view=GlXI4N8AAAAJ:QAOzB4mb83kC"
-    },
-    "scholar_id": "GlXI4N8AAAAJ:QAOzB4mb83kC",
-    "selected": false
   },
   {
     "title": "The role of unmanned aerial vehicles and mmWave in 5G: Recent advances and challenges",
